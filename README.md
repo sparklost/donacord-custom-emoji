@@ -1,18 +1,18 @@
-# endcord-custom-emoji
-An extension for [endcord](https://github.com/sparklost/endcord) discord TUI client, that adds command to insert any discord emoji or sticker as image url, so it will appear as embed.  
+# donacord-custom-emoji
+An extension for [donacord](https://github.com/sparklost/donacord) discord TUI client, that adds command to insert any discord emoji or sticker as image url, so it will appear as embed.  
 Adds command `insert_custom_emoji [emoji/sticker]`. it expects `<:emoji_name:en=moji_id>` or `<;sticker_id;>` as argument.  
 They can be inserted with emoji/sticker assist.  
 Assist is overriden to show all emoji and stickers only for this command.
 
 ## Installing
-See [official extensions documentation](https://github.com/sparklost/endcord/blob/main/extensions.md#installing-extensions) for installing instructions.
+See [official extensions documentation](https://github.com/sparklost/donacord/blob/main/extensions.md#installing-extensions) for installing instructions.
 Available options:
-- Git clone into `Extensions` directory located in endcord config directory.
-- Run `endcord -i https://github.com/sparklost/endcord-custom-emoji`
-- Or use endcord client-side command `install_extension sparklost/endcord-custom-emoji`
+- Git clone into `Extensions` directory located in donacord config directory.
+- Run `donacord -i https://github.com/sparklost/donacord-custom-emoji`
+- Or use donacord client-side command `install_extension sparklost/donacord-custom-emoji`
 
 ## Configuration
-All extension options are under `[main]` section in endcord config. This extension options are always prefixed with `ext_custom_emoji_`.  
+All extension options are under `[main]` section in donacord config. This extension options are always prefixed with `ext_custom_emoji_`.  
 
 ### Settings options
 - `ext_custom_hide_hyperlink = True`  
@@ -26,6 +26,6 @@ All extension options are under `[main]` section in endcord config. This extensi
 ## Disclaimer
 > [!WARNING]
 > Using third-party client is against Discord's Terms of Service and may cause your account to be banned!  
-> **Use endcord and/or this extension at your own risk!**  
+> **Use donacord and/or this extension at your own risk!**  
 > If this extension is modified, it may be used for harmful or unintended purposes.  
 > **The developer is not responsible for any misuse or for actions taken by users.**  

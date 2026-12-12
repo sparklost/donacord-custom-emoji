@@ -1,13 +1,13 @@
 import logging
 import re
 
-from endcord import formatter
+from donacord import formatter
 
 EXT_NAME = "Custom Emoji"
-EXT_VERSION = "0.1.2"
-EXT_ENDCORD_VERSION = "1.6.0"
+EXT_VERSION = "0.1.3"
+EXT_DONACORD_VERSION = "1.6.0"
 EXT_DESCRIPTION = "An extension that adds command to insert any discord emoji or sticker as image url, so it will appear as embed"
-EXT_SOURCE = "https://github.com/sparklost/endcord-custom-emoji"
+EXT_SOURCE = "https://github.com/sparklost/donacord-custom-emoji"
 EXT_COMMAND_ASSIST = (
     ("insert_custom_emoji - insert discord emoji as image url in input line", "insert_custom_emoji"),
 )
